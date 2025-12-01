@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Works Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">Works</div>
+        <div class="nav-filters">
+            <input type="file" id="mediaInput" multiple accept="image/*,video/*" style="display:none">
+            <button id="loadBtn" class="upload-btn">📁 Add Media</button>
+            <select id="typeFilter">
+                <option value="all">All</option>
+                <option value="image">Images</option>
+                <option value="video">Videos</option>
+            </select>
+            <select id="sortFilter">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+            </select>
+            <button id="saveBtn" class="save-btn">💾 Save Gallery</button>
+        </div>
+    </nav>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <div class="modal-media" id="modalMedia"></div>
+            <div class="modal-title" id="modalTitle"></div>
+        </div>
+    </div>
+
+    <div class="gallery" id="gallery">
+        <div class="empty-state">
+            <h2>🎨 Your Works Gallery</h2>
+            <p>Click "Add Media" or drag & drop files<br>Everything auto-saves to GitHub Pages!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
